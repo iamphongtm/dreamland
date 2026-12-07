@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.tmp
+_raw_*
+_extract.py
+_build.py
