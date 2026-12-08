@@ -7,3 +7,5 @@ Thumbs.db
 _raw_*
 _extract.py
 _build.py
+node_modules/
+.env
